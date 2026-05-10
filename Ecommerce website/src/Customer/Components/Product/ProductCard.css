@@ -1,0 +1,10 @@
+/* Smooth hover animation */
+.productCard {
+  transition: all 0.3s ease;
+}
+
+/* Ecommerce hover effect */
+.productCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
